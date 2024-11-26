@@ -15,6 +15,7 @@
     "./*": "./lib/*.js"
   },
   "dependencies": {
+    "@apache-annotator/annotation": "^0.3.0",
     "@apache-annotator/dom": "^0.3.0",
     "@apache-annotator/selector": "^0.3.0",
     "@babel/runtime-corejs3": "^7.13.10"

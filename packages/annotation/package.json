@@ -1,0 +1,25 @@
+{
+  "name": "@apache-annotator/annotation",
+  "version": "0.3.0",
+  "description": "Web Annotation types and utilities.",
+  "homepage": "https://annotator.apache.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/apache/incubator-annotator.git",
+    "directory": "packages/annotation"
+  },
+  "license": "Apache-2.0",
+  "author": "Apache Software Foundation",
+  "type": "module",
+  "exports": "./lib/index.js",
+  "main": "./lib/index.js",
+  "dependencies": {
+    "@babel/runtime-corejs3": "^7.13.10"
+  },
+  "engines": {
+    "node": "^14.15 || ^15.4 || >=16"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
